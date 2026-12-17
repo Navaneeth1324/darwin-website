@@ -11,11 +11,13 @@
   const GFORM = {
     id: '1FAIpQLSdb9Ds1zMjF_eppnXf67zhFOgjRk84pXOAHJpKMeotSjrKndg',
     fields: {
-      name: '',     // e.g. 'entry.123456789'
-      company: '',
-      email: '',
-      ffb: '',
-      message: '',
+      name: 'entry.1851412051',     // Full Name
+      company: 'entry.380382882',   // Company Name
+      phone: 'entry.305056315',     // Phone Number
+      region: 'entry.137533498',    // Project Region (In India / Out of India)
+      country: 'entry.761501037',   // Country, if outside India
+      service: 'entry.907638279',   // Type of service needed
+      message: 'entry.1845347806',  // Message describing your enquiry
     },
   };
 
@@ -123,6 +125,10 @@
 
   // Site assessment form
   const form = $('#assess-form');
+  if (form) form.addEventListener('change', () => {
+    const out = form.elements.region.value === 'Out of India';
+    $('#country-row').classList.toggle('hidden', !out);
+  });
   if (form) form.addEventListener('submit', async e => {
     e.preventDefault();
     const msg = $('#form-msg');
@@ -130,7 +136,10 @@
     const data = new URLSearchParams();
     for (const [k, entry] of Object.entries(GFORM.fields)) {
       const el = form.elements[k];
-      if (entry && el) data.append(entry, el.value);
+      if (!entry || !el) continue;
+      let v = el.value.trim();
+      if (k === 'phone') v = v.replace(/[^\d+]/g, '');
+      if (v) data.append(entry, v);
     }
     btn.disabled = true;
     try {

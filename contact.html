@@ -35,11 +35,20 @@
   <form class="card reveal" id="assess-form" name="site-assessment">
     
     <p class="hidden"><label>Leave empty <input name="bot-field" id="bot-field"></label></p>
-    <label>Full name<input id="f-name" name="name" autocomplete="name" required></label>
-    <label>Company / mill<input id="f-company" name="company" autocomplete="organization"></label>
-    <label>Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
-    <label>FFB processed (t/year)<input id="f-ffb" name="ffb" inputmode="numeric"></label>
-    <label>Message<textarea id="f-msg" name="message"></textarea></label>
+    <label>Full name *<input id="f-name" name="name" autocomplete="name" required></label>
+    <label>Company name *<input id="f-company" name="company" autocomplete="organization" required></label>
+    <label>Phone number *<input id="f-phone" name="phone" type="tel" autocomplete="tel" required></label>
+    <fieldset class="radios"><legend>Project region *</legend>
+      <label><input type="radio" id="f-region-in" name="region" value="In India" required> In India</label>
+      <label><input type="radio" id="f-region-out" name="region" value="Out of India"> Out of India</label>
+    </fieldset>
+    <label id="country-row" class="hidden">Country or location<input id="f-country" name="country" autocomplete="country-name"></label>
+    <fieldset class="radios"><legend>Type of service needed *</legend>
+      <label><input type="radio" id="f-svc-1" name="service" value="Project Consultation" required> Project consultation</label>
+      <label><input type="radio" id="f-svc-2" name="service" value="Software Development"> Software development</label>
+      <label><input type="radio" id="f-svc-3" name="service" value="Other"> Other</label>
+    </fieldset>
+    <label>Message describing your enquiry<textarea id="f-msg" name="message" placeholder="Mill capacity (FFB t/year), what you need, timelines"></textarea></label>
     <div><button class="btn btn-primary" type="submit">Request a site assessment</button></div>
     <p class="form-msg hidden" id="form-msg" role="status"></p>
   </form>
