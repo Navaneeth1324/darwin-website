@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Darwin Technologies & Exports</title>
+<meta name="claude:search" content="Website for Darwin Technologies &amp; Exports, a Hyderabad engineering firm that builds palm fibre oil extraction plants, refinery equipment and process machinery. Dark green and amber design with pages for the company, past projects, the PFOE plant and a site assessment form.">
+<meta name="description" content="Request a site assessment for a PFOE plant at your mill.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><b>DARWIN<i>.</i></b><small>Technologies &amp; Exports Pvt. Ltd.</small></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="experience.html">Experience</a><a href="pfoe-plant.html">PFOE Plant</a><a href="contact.html" class='active'>Contact</a><a class="btn btn-primary" href="contact.html">Talk to an engineer</a></nav>
+  </div>
+</header>
+<main>
+
+<section class="hero"><div class="wrap split" style="align-items:start">
+  <div class="reveal">
+    <div class="eyebrow">Site assessment</div>
+    <h1>Find out what your mill could recover</h1>
+    <p class="lead">Share your mill data and we will size the plant and build the business case around your own numbers.</p>
+    <div class="numbered">
+      <div><i>1</i><span><b>Characterise the feed</b><p>Annual FFB throughput, actual fibre flow, residual oil and moisture.</p></span></div>
+      <div><i>2</i><span><b>Review mill integration</b><p>Space, fibre routing, steam, cooling and site safety requirements.</p></span></div>
+      <div><i>3</i><span><b>Estimate project economics</b><p>Oil specifications, offtake price, and capital and operating costs.</p></span></div>
+    </div>
+  </div>
+  <form class="card reveal" id="assess-form" name="site-assessment">
+    
+    <p class="hidden"><label>Leave empty <input name="bot-field" id="bot-field"></label></p>
+    <label>Full name<input id="f-name" name="name" autocomplete="name" required></label>
+    <label>Company / mill<input id="f-company" name="company" autocomplete="organization"></label>
+    <label>Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+    <label>FFB processed (t/year)<input id="f-ffb" name="ffb" inputmode="numeric"></label>
+    <label>Message<textarea id="f-msg" name="message"></textarea></label>
+    <div><button class="btn btn-primary" type="submit">Request a site assessment</button></div>
+    <p class="form-msg hidden" id="form-msg" role="status"></p>
+  </form>
+</div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand"><b>Darwin Technologies &amp; Exports Pvt. Ltd.</b><p class="muted">Machinery for oil extraction, refineries, allied projects and the chemical industry.</p></div>
+      <div class="addr"><h4>Registered office</h4><p>16-11-511/D/414/2 Shalivahana Nagar, Moosarambagh, Hyderabad, Telangana 500036</p></div>
+      <div><h4>Manufacturing site</h4><p>TSIIC Park, Dandu Malakapur, Telangana</p></div>
+      <div><h4>Contact</h4><button class="btn btn-ghost phone-btn" type="button">Show phone number</button><p><a href="mailto:darwintechexports@gmail.com">darwintechexports@gmail.com</a></p></div>
+    </div>
+    <div class="foot-legal"><span>&copy; 2026 Darwin Technologies &amp; Exports Private Limited</span><span>CIN U29304TG2022PTC161730</span></div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
